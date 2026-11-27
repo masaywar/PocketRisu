@@ -1,4 +1,5 @@
 <script lang="ts">
+    import SettingFieldLabel from "src/lib/Setting/Wrappers/SettingFieldLabel.svelte";
     import ShBadge from "src/lib/UI/GUI/ShBadge.svelte";
     import ShButton from "src/lib/UI/GUI/ShButton.svelte";
     import IconButton from "src/lib/UI/GUI/IconButton.svelte";
@@ -183,6 +184,7 @@
                     <TrashIcon />
                 </IconButton>
             </div>
+            <SettingFieldLabel label={language.comfyWorkflow} helpKey="comfyWorkflow" />
             <TextAreaInput
                 height="32"
                 fullwidth
